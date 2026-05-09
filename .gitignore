@@ -1,0 +1,28 @@
+# environment variables / secrets
+.env
+
+# python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# jupyter
+.ipynb_checkpoints/
+
+# trained model weights (large binaries; rebuild from training/ or copy in manually)
+*.pth
+
+# terraform: provider plugins, state, and any user-specific tfvars
+infrastructure/.terraform/
+infrastructure/*.tfstate
+infrastructure/*.tfstate.*
+infrastructure/terraform.tfvars
+infrastructure/*.auto.tfvars
+
+# editor/IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store

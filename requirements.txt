@@ -1,0 +1,19 @@
+--extra-index-url https://download.pytorch.org/whl/cu124
+
+kagglehub
+numpy
+pandas
+matplotlib
+scikit-learn
+jupyter
+ipykernel
+torch
+torchvision
+pillow
+seaborn
+tqdm
+torchmetrics
+tensorboard
+dotenv
+base64
+json
